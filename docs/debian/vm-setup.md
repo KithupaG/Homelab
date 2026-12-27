@@ -4,9 +4,9 @@ This walks through creating a Debian 13 ("trixie") virtual machine on Proxmox VE
 
 ## Prerequisites
 
-- Proxmox VE installed and reachable at `https://192.168.1.10:8006` (see [Installing Proxmox VE](../proxmox/installation.md))
+- Proxmox VE installed and reachable at `192.168.8.50:8006` (see [Installing Proxmox VE](../proxmox/installation.md))
 - The Debian 13 ISO uploaded to `local` or `hdd-storage` (see [Proxmox Storage & ISO Uploads](../proxmox/storage-and-isos.md))
-- 32 GB RAM available on the host (plenty for a 4 GB guest plus other VMs)
+- 32 GB RAM available on the host
 
 ## Step 1 — Create the Virtual Machine
 
